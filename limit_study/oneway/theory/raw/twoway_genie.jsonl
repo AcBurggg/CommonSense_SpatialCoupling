@@ -1,0 +1,6 @@
+{"mode":"run","q":0,"kdist":"3:1.0000","kbar":3.0000,"nd":101,"r":12.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":1.3460e+00,"miss":0.48805,"fp":0.12500,"bethe_HXgY_bits_per_d":nan,"secs":6}
+{"mode":"run","q":0,"kdist":"3:1.0000","kbar":3.0000,"nd":101,"r":16.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":8.1710e-01,"miss":0.21045,"fp":0.06500,"bethe_HXgY_bits_per_d":nan,"secs":6}
+{"mode":"run","q":0,"kdist":"3:1.0000","kbar":3.0000,"nd":101,"r":20.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":4.7336e-01,"miss":0.08755,"fp":0.03500,"bethe_HXgY_bits_per_d":nan,"secs":5}
+{"mode":"run","q":0,"kdist":"4:1.0000","kbar":4.0000,"nd":101,"r":12.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":1.1099e+00,"miss":0.41030,"fp":0.09000,"bethe_HXgY_bits_per_d":nan,"secs":11}
+{"mode":"run","q":0,"kdist":"4:1.0000","kbar":4.0000,"nd":101,"r":16.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":4.5758e-01,"miss":0.11390,"fp":0.03500,"bethe_HXgY_bits_per_d":nan,"secs":12}
+{"mode":"run","q":0,"kdist":"4:1.0000","kbar":4.0000,"nd":101,"r":20.0000,"noise":1,"N":20000,"ok":0,"iters":152,"err":1.9653e-01,"miss":0.03155,"fp":0.01000,"bethe_HXgY_bits_per_d":nan,"secs":6}

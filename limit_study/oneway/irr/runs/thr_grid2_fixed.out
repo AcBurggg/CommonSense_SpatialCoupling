@@ -1,0 +1,16 @@
+R70 n/d=36   threshold 1.1350 x
+R70 n/d=51   threshold 1.0911 x
+R70 n/d=71   threshold 1.0528 x
+R70 n/d=101  threshold 1.0156 x
+R70 n/d=141  threshold 1.0531 x
+R70 n/d=201  threshold 1.1045 x
+R70 n/d=283  threshold 1.1627 x
+R70 n/d=400  threshold 1.2294 x
+R50 n/d=36   threshold 1.1402 x
+R50 n/d=51   threshold 1.0966 x
+R50 n/d=71   threshold 1.0583 x
+R50 n/d=101  threshold 1.0215 x
+R50 n/d=141  threshold 1.0531 x
+R50 n/d=201  threshold 1.0978 x
+R50 n/d=283  threshold 1.1493 x
+R50 n/d=400  threshold 1.2084 x

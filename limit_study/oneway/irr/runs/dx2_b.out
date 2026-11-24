@@ -1,0 +1,10 @@
+== n=3964000 ones=10000 trial=3 seed=95 x=1.08 damp=0.5 cyc=1
+  ge T=5: U 3378 (3304 structural) rows 5857 cover 1 consistent 1 free 10 | wrong outside U 14 | 1 sets, best order -1 -> no
+  ge T=8: U 3494 (3290 structural) rows 5953 cover 1 consistent 1 free 23 | wrong outside U 14 | 1 sets, best order -1 -> no
+  ge T=11: U 4009 (3238 structural) rows 6303 cover 1 consistent 1 free 148 | wrong outside U 14 | 1 sets, best order -1 -> no
+  ge T=14: U 5258 (3160 structural) rows 7242 cover 1 consistent 1 free 407 | wrong outside U 12 | 1 sets, best order -1 -> no
+  ge T=17: U 9865 (3094 structural) rows 0 cover 1 consistent 0 free 0 | wrong outside U 0 | 0 sets, best order -1 -> too big
+  FAILED: unsat 1 wrong 16, decided ones 9998 (truth 10000)
+  piece 0: 16 wrong elements; rows touched once 1, twice 17, more 0; unsatisfied rows 1
+    w2:-18(1) w2:-16(1) w2:-15(1) w2:-15(1) w2:-12(1) w2:-11(1) w2:+3(0) w2:+15(0) w2:+16(0) w2:+16(0) w2:+16(0) w2:+18(0) w2:+18(0) w3:-16(1) w3:+16(0) w3:+17(0) 
+{"n":3964000,"d":10000, ... "trials":1,"ok":0,"ok_bp":0,"silent":0, ... "cyc_ok":0,"cyc_maxdim":0,"cyc_maxcore":0,"bp_fails":[{"t":0,"unsat":1,"wrong":16,"list":0,"nodes":322,"ok":0,"top":0}]}

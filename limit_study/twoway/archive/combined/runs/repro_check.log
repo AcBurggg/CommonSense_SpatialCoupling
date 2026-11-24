@@ -1,0 +1,6 @@
+built
+IDENTICAL: n=20000 dA=200 dB=200 k=5 ratio=7.0 decoder=bp trials=6 threads=3 seed=7
+IDENTICAL: n=20000 dA=200 dB=200 k=5 ratio=8.5 decoder=mp trials=6 threads=3 seed=13
+IDENTICAL: n=20000 dA=40 dB=400 k=5 ratio=5.0 decoder=bp trials=6 threads=3 seed=424242 max_rounds=40
+IDENTICAL: n=100000 dA=1000 dB=1000 k=5 ratio=7.0 decoder=bp trials=3 threads=3 seed=424242
+COSTLAYER-IDENTICAL

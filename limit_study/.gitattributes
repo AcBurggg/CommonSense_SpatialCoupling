@@ -1,0 +1,2 @@
+# shell scripts are run under Linux/WSL: keep their line endings as LF on every checkout
+*.sh text eol=lf

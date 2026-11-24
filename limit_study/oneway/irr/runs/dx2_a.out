@@ -1,0 +1,2 @@
+== n=1500000 ones=500000 trial=2 seed=83 x=1.03 cyc=1
+{"n":1500000,"d":500000, ... "trials":1,"ok":1,"ok_bp":0,"silent":0, ... "cyc_ok":1,"cyc_maxdim":13,"cyc_maxcore":1297,"bp_fails":[{"t":0,"unsat":2,"wrong":6,"list":0,"nodes":4,"ok":1,"top":0}]}

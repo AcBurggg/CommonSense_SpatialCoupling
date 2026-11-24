@@ -1,0 +1,11 @@
+    Bob decode 0: bt TP 1943 FP 23 missed 57 (BP rule: TP 7 FP 0) of 2000; floating 0
+  round 1 (Bob): nonzero residual rows 1119, status 0
+    Alice decode 0: bt TP 200 FP 23 missed 0 (BP rule: TP 200 FP 23) of 200; floating 0
+  round 2 (Alice): nonzero residual rows 277, status 0
+    Bob decode 1: bt TP 1935 FP 63 missed 65 (BP rule: TP 38 FP 2) of 2000; floating 0
+  round 3 (Bob): nonzero residual rows 373, status 0
+    Alice decode 1: bt TP 200 FP 47 missed 0 (BP rule: TP 200 FP 47) of 200; floating 0
+  round 4 (Alice): nonzero residual rows 305, status 1
+    Bob decode 2: bt TP 1937 FP 62 missed 63 (BP rule: TP 36 FP 3) of 2000; floating 0
+  round 5 (Bob): nonzero residual rows 400, status 1
+trial 0 ok=0 zero=0 rounds=9 first=21243 res=16035 resblk=18420 fing=0 resolve=0 83.3s

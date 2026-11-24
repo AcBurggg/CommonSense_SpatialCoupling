@@ -1,0 +1,16 @@
+sym_s1 IDENTICAL (284 fields)
+asym_s1 IDENTICAL (257 fields)
+hsym_s1 IDENTICAL (244 fields)
+small_sym_s5 IDENTICAL (199 fields)
+DONE
+r2fin_asym_s2024 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":8.88 KB="avg_total_best_KB":3.13 "df_m2_KB":0.3553,"df_m3_KB":0.0792,"df_later_KB":0.0177,"df_ver_KB":0.0221,"df_msgs":9.875,"df_msgs_hist":[0,0,0,0,0,8] 
+r2fin_asym_s8675 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":8.00 KB="avg_total_best_KB":3.08 "df_m2_KB":0.3482,"df_m3_KB":0.0648,"df_later_KB":0.0127,"df_ver_KB":0.0068,"df_msgs":9.000,"df_msgs_hist":[0,0,0,0,0,8] 
+r2fin_hasym_s2024 "success":7,"zero_residual":7,"silent_errors":0,"avg_rounds":6.29 KB="avg_total_best_KB":3.41 "df_m2_KB":0.3653,"df_m3_KB":0.0669,"df_later_KB":0.0146,"df_ver_KB":0.0179,"df_msgs":7.286,"df_msgs_hist":[1,0,0,3,0,4] "h_KB":3.9075,"h_msgs":10.500
+r2fin_hasym_s8675 "success":7,"zero_residual":7,"silent_errors":0,"avg_rounds":6.86 KB="avg_total_best_KB":3.32 "df_m2_KB":0.3479,"df_m3_KB":0.0742,"df_later_KB":0.0250,"df_ver_KB":0.0274,"df_msgs":7.857,"df_msgs_hist":[1,0,0,3,1,3] "h_KB":3.8176,"h_msgs":11.250
+hyb2_sym_s3 "success":6,"zero_residual":6,"silent_errors":0,"avg_rounds":6.50 KB="avg_total_best_KB":5.10 "df_m2_KB":0.0000,"df_m3_KB":0.0000,"df_later_KB":0.6409,"df_ver_KB":0.1361,"df_msgs":7.500,"df_msgs_hist":[0,0,0,0,0,6] 
+hyb2_sym_s7 "success":6,"zero_residual":6,"silent_errors":0,"avg_rounds":6.50 KB="avg_total_best_KB":5.07 "df_m2_KB":0.0000,"df_m3_KB":0.0000,"df_later_KB":0.5876,"df_ver_KB":0.1550,"df_msgs":7.500,"df_msgs_hist":[0,0,0,0,0,6] 
+r2s3_sym_a0114_s7 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":4.12 KB="avg_total_best_KB":5.32 "df_m2_KB":1.5514,"df_m3_KB":0.2710,"df_later_KB":0.0027,"df_ver_KB":0.1729,"df_msgs":5.125,"df_msgs_hist":[0,0,0,7,1,0] 
+r2s3_sym_d118_s7 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":4.38 KB="avg_total_best_KB":5.29 "df_m2_KB":1.5848,"df_m3_KB":0.2710,"df_later_KB":0.0027,"df_ver_KB":0.1729,"df_msgs":5.375,"df_msgs_hist":[0,0,0,6,1,1] 
+r2s3_sym_a0114_s13 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":4.00 KB="avg_total_best_KB":5.31 "df_m2_KB":1.5570,"df_m3_KB":0.2721,"df_later_KB":0.0029,"df_ver_KB":0.1518,"df_msgs":5.000,"df_msgs_hist":[0,0,0,8,0,0] 
+r2s3_sym_d118_s13 "success":8,"zero_residual":8,"silent_errors":0,"avg_rounds":4.25 KB="avg_total_best_KB":5.27 "df_m2_KB":1.5940,"df_m3_KB":0.2721,"df_later_KB":0.0029,"df_ver_KB":0.1518,"df_msgs":5.250,"df_msgs_hist":[0,0,0,7,0,1] 
+R2C4_DONE

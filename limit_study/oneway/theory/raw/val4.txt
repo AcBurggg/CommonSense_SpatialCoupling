@@ -1,0 +1,3 @@
+{"mode":"thr","q":0,"kdist":"8:1.0000","kbar":8.0000,"nd":101,"N":50000,"iters_max":2000,"seed":1,"r_lo":4.7285,"r_hi":4.7383,"iters_at_hi":93,"iters_at_lo":524,"raw_cost_over_LB":nan}  [159s]
+{"mode":"thr","q":2,"kdist":"5:1.0000","kbar":5.0000,"nd":101,"N":200000,"iters_max":2000,"seed":1,"r_lo":11.5156,"r_hi":11.5234,"iters_at_hi":479,"iters_at_lo":385,"raw_cost_over_LB":1.4237}  [976s]
+{"mode":"thr","q":0,"kdist":"8:1.0000","kbar":8.0000,"nd":101,"N":200000,"iters_max":2000,"seed":1,"r_lo":4.7578,"r_hi":4.7676,"iters_at_hi":47,"iters_at_lo":545,"raw_cost_over_LB":nan}  [1378s]
