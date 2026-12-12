@@ -1,0 +1,21 @@
+== P1 n=10100000 d=100000 ratio 8.35 seed 56 trial 2
+  wrong element 1001: weight 2, LLR 11.2, decided 0, unsatisfied rows 0
+  wrong element 8226: weight 2, LLR 19.7, decided 0, unsatisfied rows 0
+  wrong element 32141: weight 2, LLR 5.9, decided 0, unsatisfied rows 1
+  wrong element 47708: weight 2, LLR 15.2, decided 0, unsatisfied rows 0
+  wrong element 50833: weight 3, LLR 19.6, decided 0, unsatisfied rows 0
+  wrong element 71089: weight 2, LLR 19.8, decided 0, unsatisfied rows 0
+  wrong element 621689: weight 2, LLR -19.4, decided 1, unsatisfied rows 0
+  wrong element 3716640: weight 2, LLR -19.4, decided 1, unsatisfied rows 0
+  wrong element 6262830: weight 2, LLR -6.5, decided 1, unsatisfied rows 0
+  wrong element 7917742: weight 2, LLR -19.4, decided 1, unsatisfied rows 0
+  ge T=5: U 542 (538 structural) rows 934 cover 1 consistent 0 free 0 | wrong outside U 8 | 1 sets, best order -1 -> no
+  ge T=8: U 542 (536 structural) rows 934 cover 1 consistent 0 free 0 | wrong outside U 8 | 1 sets, best order -1 -> no
+  ge T=11: U 609 (527 structural) rows 1006 cover 1 consistent 0 free 0 | wrong outside U 8 | 1 sets, best order -1 -> no
+  ge T=14: U 663 (524 structural) rows 1060 cover 1 consistent 0 free 0 | wrong outside U 7 | 1 sets, best order -1 -> no
+  ge T=17: U 1180 (489 structural) rows 1597 cover 1 consistent 1 free 6 | wrong outside U 6 | 1 sets, best order -1 -> no
+  ge T=20: U 6342 (489 structural) rows 0 cover 1 consistent 0 free 0 | wrong outside U 0 | 0 sets, best order -1 -> too big
+  FAILED: unsat 1 wrong 10, decided ones 99998 (truth 100000)
+  piece 0: 10 wrong elements; rows touched once 1, twice 10, more 0; unsatisfied rows 1
+    w2:-19(1) w2:-19(1) w2:-19(1) w2:-7(1) w2:+6(0) w2:+11(0) w2:+15(0) w2:+20(0) w2:+20(0) w3:+20(0) 
+{"n":10100000,"d":100000,"kavg":9.126,"kdist":"2:0.2022,3:0.3463,6:0.1223,8:0.1765,16:0.0224,20:0.0634,30:0.0240,50:0.0224,100:0.0201,200:0.0003","ratio":8.350,"matrix":"uniform","wfrac":0.050,"l":835000,"trials":1,"ok":0,"ok_bp":0,"silent":0,"fin_used":1,"fin_ok":0,"cw_ok":0,"guess_ok":0,"guesses":0,"ge_ok":0,"ge_orders":[0,0,0,0],"ge_maxu":0,"ge_maxfree":0,"max_list":0,"topups":0,"avg_iters":511.0,"avg_secs":2941.24,"base_bits":835096,"avg_bits":835096.0,"lb_bits":809364,"base_over_lb":1.0318,"cost_over_lb":1.0318,"cyc_ok":0,"cyc_maxdim":0,"cyc_maxcore":0,"bp_fails":[{"t":0,"unsat":1,"wrong":10,"list":0,"nodes":11,"ok":0,"top":0}]}

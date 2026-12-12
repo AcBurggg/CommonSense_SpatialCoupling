@@ -1,0 +1,33 @@
+P2 (design 101)    n/d=51    threshold 1.0852 x   (r=7.706110033698444)   
+P2 (design 101)    n/d=71    threshold 1.0463 x   (r=7.93354132245733)   
+P2 (design 101)    n/d=101   threshold 1.0089 x   (r=8.165739186117605)   
+sc_study\oneway\irr\de_lp.py:67: RuntimeWarning: overflow encountered in exp
+  tot = np.fft.irfft(np.exp(c * (A - 1.0)), NG)
+sc_study\oneway\irr\de_lp.py:67: RuntimeWarning: invalid value encountered in exp
+  tot = np.fft.irfft(np.exp(c * (A - 1.0)), NG)
+site-packages\numpy\fft\_pocketfft.py:101: RuntimeWarning: invalid value encountered in irfft
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+sc_study\oneway\irr\de_lp.py:68: RuntimeWarning: overflow encountered in exp
+  sgn = np.fft.irfft(np.exp(c * (B - 1.0)), NG)
+sc_study\oneway\irr\de_lp.py:68: RuntimeWarning: invalid value encountered in exp
+  sgn = np.fft.irfft(np.exp(c * (B - 1.0)), NG)
+P2 (design 101)    n/d=141   threshold nan x   (r=None)   
+P2 (design 101)    n/d=201   threshold nan x   (r=None)   
+N21 (design 21)    n/d=21    threshold 1.0109 x   (r=5.863570887511931)   
+sc_study\oneway\irr\de_lp.py:70: RuntimeWarning: invalid value encountered in subtract
+  odd = np.maximum(0.5 * (tot - sgn), 0.0)
+sc_study\oneway\irr\de_lp.py:73: RuntimeWarning: invalid value encountered in multiply
+  np.add.at(b, M + _li, even * (1 - _lw)); np.add.at(b, M + _li1, even * _lw)
+N21 (design 21)    n/d=33    threshold 1.2397 x   (r=8.014421556025384)   
+N21 (design 21)    n/d=51    threshold 1.3195 x   (r=9.369679920701937)   
+sc_study\oneway\irr\de_lp.py:85: RuntimeWarning: overflow encountered in multiply
+  full = np.fft.irfft(np.fft.rfft(x, _FN) * np.fft.rfft(y, _FN), _FN)[:2 * Q - 1]
+interp 21..101     n/d=33    threshold 1.1139 x   (r=7.201341147323484)   2:0.2870,3:0.3415,7:0.2049,8:0.0374,16:0.0100,20:0.0757,30:0.0009,40:0.0109,50:0.0094,70:0.0120,100:0.0069,150:0.0035
+interp 21..101     n/d=46    threshold 1.0598 x   (r=7.366006826007773)   2:0.2615,3:0.3439,7:0.2265,8:0.0276,16:0.0173,20:0.0753,30:0.0006,40:0.0096,50:0.0163,70:0.0084,100:0.0067,150:0.0061
+interp 21..101     n/d=51    threshold 1.0352 x   (r=7.350965900517923)   2:0.2536,3:0.3447,7:0.2333,8:0.0245,16:0.0196,20:0.0752,30:0.0005,40:0.0092,50:0.0185,70:0.0073,100:0.0066,150:0.0069
+interp 21..101     n/d=71    threshold 1.0104 x   (r=7.660770108955448)   2:0.2283,3:0.3472,7:0.2549,8:0.0147,16:0.0269,20:0.0748,30:0.0003,40:0.0079,50:0.0254,70:0.0038,100:0.0063,150:0.0095
+interp 101..1001   n/d=201   threshold 1.4611 x   (r=13.281348005600105)   2:0.1678,3:0.3369,6:0.0483,7:0.2515,8:0.0030,16:0.0651,20:0.0585,30:0.0028,40:0.0145,50:0.0301,70:0.0006,100:0.0082,150:0.0127
+site-packages\numpy\fft\_pocketfft.py:101: RuntimeWarning: overflow encountered in irfft
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+interp 101..1001   n/d=318   threshold 1.4459 x   (r=14.101927704080879)   2:0.1454,3:0.3283,6:0.0805,7:0.2338,8:0.0021,16:0.0854,20:0.0480,30:0.0046,40:0.0198,50:0.0284,70:0.0011,100:0.0096,150:0.0130
+interp 101..1001   n/d=500   threshold 1.0215 x   (r=10.630500997820473)   2:0.1234,3:0.3199,6:0.1122,7:0.2165,8:0.0013,16:0.1053,20:0.0376,30:0.0064,40:0.0249,50:0.0267,70:0.0015,100:0.0110,150:0.0133

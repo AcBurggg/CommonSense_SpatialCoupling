@@ -1,0 +1,15 @@
+mode=run q=0 k=2 noise=1 nd=101 r=8 N=20000 iters=800 stall=150
+mode=run q=0 k=2 noise=1 nd=101 r=12 N=20000 iters=800 stall=150
+mode=run q=0 k=2 noise=1 nd=101 r=16 N=20000 iters=800 stall=150
+mode=run q=0 k=2 noise=1 nd=101 r=20 N=20000 iters=800 stall=150
+mode=run q=0 k=2 noise=1 nd=101 r=24 N=20000 iters=800 stall=150
+mode=run q=0 k=3 noise=1 nd=101 r=8 N=20000 iters=800 stall=150
+mode=run q=0 k=3 noise=1 nd=101 r=12 N=20000 iters=800 stall=150
+mode=run q=0 k=3 noise=1 nd=101 r=16 N=20000 iters=800 stall=150
+mode=run q=0 k=3 noise=1 nd=101 r=20 N=20000 iters=800 stall=150
+mode=run q=0 k=3 noise=1 nd=101 r=24 N=20000 iters=800 stall=150
+mode=run q=0 k=4 noise=1 nd=101 r=8 N=20000 iters=800 stall=150
+mode=run q=0 k=4 noise=1 nd=101 r=12 N=20000 iters=800 stall=150
+mode=run q=0 k=4 noise=1 nd=101 r=16 N=20000 iters=800 stall=150
+mode=run q=0 k=4 noise=1 nd=101 r=20 N=20000 iters=800 stall=150
+mode=run q=0 k=4 noise=1 nd=101 r=24 N=20000 iters=800 stall=150

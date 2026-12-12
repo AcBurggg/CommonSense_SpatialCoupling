@@ -1,0 +1,8 @@
+    Bob decode 0: bt TP 831 FP 47 missed 169 (BP rule: TP 243 FP 33) of 1000; floating 0
+  round 1 (Bob): nonzero residual rows 3735, status 0
+    Alice decode 0: bt TP 994 FP 39 missed 6 (BP rule: TP 985 FP 37) of 1000; floating 0
+  round 2 (Alice): nonzero residual rows 792, status 0
+    Bob decode 1: bt TP 1000 FP 39 missed 0 (BP rule: TP 1000 FP 39) of 1000; floating 0
+  round 3 (Bob): nonzero residual rows 30, status 0
+    Alice decode 1: bt TP 1000 FP 0 missed 0 (BP rule: TP 1000 FP 0) of 1000; floating 0
+trial 0 ok=1 zero=1 rounds=6 first=22198 res=18655 resblk=20207 fing=0 resolve=0 9.0s

@@ -1,0 +1,7 @@
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 987991, core 0 columns x 0 rows, inactivated 0, consistent, free 0, candidates 1 -> solved
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 987768, core 43 columns x 43 rows, inactivated 1, consistent, free 1, candidates 1 -> solved
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 988131, core 35 columns x 35 rows, inactivated 1, consistent, free 1, candidates 1 -> solved
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 988321, core 9 columns x 9 rows, inactivated 1, consistent, free 1, candidates 1 -> solved
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 35543, core 1905777 columns x 1909630 rows, inactivated 740, consistent, free 0, candidates 1 -> solved
+  ef A w<=200 T=0: unknowns 2000000, forced by peeling 988472, core 0 columns x 0 rows, inactivated 0, consistent, free 0, candidates 1 -> solved
+KD2_DONE kd_big.jsonl 2000000 1000000 ef_dense=64 ef_mem=3000 ef_imax=20000 verbose=1

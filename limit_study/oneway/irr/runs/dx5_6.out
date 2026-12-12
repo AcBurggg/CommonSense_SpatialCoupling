@@ -1,0 +1,29 @@
+== P2 n=1010000 d=10000 ratio 8.40 seed 77 trial 6
+  wrong element 8090: weight 3, LLR 17.0, decided 0, unsatisfied rows 0
+  wrong element 9000: weight 2, LLR 1.1, decided 0, unsatisfied rows 1
+  wrong element 9146: weight 2, LLR 21.2, decided 0, unsatisfied rows 0
+  wrong element 9380: weight 3, LLR 26.3, decided 0, unsatisfied rows 0
+  wrong element 163888: weight 2, LLR -19.4, decided 1, unsatisfied rows 0
+  wrong element 866729: weight 3, LLR -19.3, decided 1, unsatisfied rows 0
+  wrong element 908586: weight 2, LLR -3.8, decided 1, unsatisfied rows 0
+  ge T=5: U 606 (582 structural) rows 1025 cover 1 consistent 1 free 2 | wrong outside U 5 | 1 sets, best order -1 -> no
+  ge T=8: U 662 (572 structural) rows 1078 cover 1 consistent 1 free 6 | wrong outside U 5 | 1 sets, best order -1 -> no
+  ge T=11: U 1077 (542 structural) rows 1422 cover 1 consistent 1 free 71 | wrong outside U 5 | 1 sets, best order -1 -> no
+  ge T=14: U 1660 (512 structural) rows 1927 cover 1 consistent 1 free 143 | wrong outside U 5 | 1 sets, best order -1 -> no
+  ge T=17: U 3571 (494 structural) rows 3348 cover 1 consistent 1 free 618 | wrong outside U 4 | 1 sets, best order -1 -> no
+  ge T=20: U 8715 (455 structural) rows 0 cover 1 consistent 0 free 0 | wrong outside U 0 | 0 sets, best order -1 -> too big
+  ef A w<=0 T=25: unknowns 37718, forced by peeling 0, core 34874 columns x 20611 rows, inactivated 12001, consistent, free -1, candidates 0 -> too big
+  ef A w<=0 T=15: unknowns 1563, forced by peeling 0, core 1336 columns x 1106 rows, inactivated 233, consistent, free 230, candidates 231 -> no
+  ef A w<=0 T=8: unknowns 90, forced by peeling 0, core 72 columns x 66 rows, inactivated 8, consistent, free 6, candidates 64 -> no
+  ef B w<=3 T=27: unknowns 70738, forced by peeling 0, core 53629 columns x 29145 rows, inactivated 12001, consistent, free -1, candidates 0 -> too big
+  ef B w<=3 T=24: unknowns 31497, forced by peeling 0, core 25035 columns x 15382 rows, inactivated 9654, consistent, free 9653, candidates 1060 -> no
+  ef B w<=3 T=20: unknowns 12741, forced by peeling 0, core 6944 columns x 4986 rows, inactivated 1959, consistent, free 1958, candidates 1959 -> no
+  ef B w<=3 T=15: unknowns 6739, forced by peeling 0, core 1344 columns x 1113 rows, inactivated 232, consistent, free 231, candidates 232 -> no
+  ef B w<=2 T=27: unknowns 63207, forced by peeling 0, core 47258 columns x 27090 rows, inactivated 12001, consistent, free -1, candidates 0 -> too big
+  ef B w<=2 T=24: unknowns 26497, forced by peeling 0, core 22273 columns x 14178 rows, inactivated 8097, consistent, free 8095, candidates 1416 -> no
+  ef B w<=2 T=20: unknowns 8895, forced by peeling 0, core 6005 columns x 4410 rows, inactivated 1596, consistent, free 1595, candidates 1596 -> no
+  ef B w<=2 T=15: unknowns 3196, forced by peeling 0, core 994 columns x 832 rows, inactivated 164, consistent, free 162, candidates 163 -> no
+  FAILED: unsat 1 wrong 7, decided ones 9999 (truth 10000)
+  piece 0: 7 wrong elements; rows touched once 1, twice 8, more 0; unsatisfied rows 1
+    w2:-19(1) w2:-4(1) w2:+1(0) w2:+21(0) w3:-19(1) w3:+17(0) w3:+26(0) 
+{"n":1010000,"d":10000, ... "trials":1,"ok":0,"ok_bp":0,"silent":0, ... "cyc_ok":0,"cyc_maxdim":0,"cyc_maxcore":0,"ef_ok":0,"ef_maxcore":0,"ef_maxinact":0,"ef_maxfree":0,"ef_maxforced":0,"ef_maxsecs":12.29,"bp_fails":[{"t":0,"unsat":1,"wrong":7,"list":0,"nodes":114,"ok":0,"top":0}]}

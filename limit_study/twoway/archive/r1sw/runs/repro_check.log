@@ -1,0 +1,6 @@
+config 0 (c1): 111 keys compared, IDENTICAL
+  keys only in r1sw: ['variant3', 'r1sw', 'r1_a0', 'r1_a1', 'r1_a2', 'r1_inc', 'r1_dv', 'r1_f2', 'r1_fh', 'r1_dmax', 'r1_list', 'r1_damp', 'r1_iters', 'r1_stall', 'r1_warm', 'avg_r1sw_KB', 'avg_r1raw_KB', 'avg_r1_nacks', 'r1_fallbacks', 'avg_r1_iters', 'avg_r1_list_rescues', 'avg_r1_genie_noise_KB', 'avg_r1_genie_set_KB', 'r1_H', 'r1_m0', 'r1_mfin', 'r1_plane_KB', 'r1_dope', 'avg_r1_dope_KB', 'r1clip', 'avg_clip_rows', 'avg_clip_sum']
+config 1 (c2): 111 keys compared, IDENTICAL
+config 2 (c3): 111 keys compared, IDENTICAL
+config 3 (c4): 110 keys compared, IDENTICAL
+ALL IDENTICAL

@@ -1,0 +1,11 @@
+#!/bin/bash
+STUDY="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd)"   # the limit_study folder, found from where this file is
+# Final symmetric runs, part 3: the full new stack, more ratios / commit thresholds
+R=$STUDY/twoway/archive/costlayer/runs
+export OUT=$R/results.jsonl   # (was final.jsonl in the first copy of the folder)
+S="n=100000 dA=1000 dB=1000 k=5 trials=8 threads=3 matrix=uniform trace=1"
+NEW="decoder=bp fp=end ctx=1 first=sw sethash=1 sw_alpha=1.08 sw_alpha2=1.5 sw_inc=0.01 sw_dv=3 sw_f2=0.4 sw_fh=0.1 sw_dmax=10"
+bash $R/run.sh new $S $NEW ratio=6.5 commit_llr=1
+bash $R/run.sh new $S $NEW ratio=8.0 commit_llr=1
+bash $R/run.sh new $S $NEW ratio=7.0 commit_llr=2
+bash $R/run.sh new $S $NEW ratio=7.5 commit_llr=2

@@ -1,0 +1,19 @@
+  E3 attempt 0: vars 2922227 rows 26611 (H 19940, noise items 34, q 0.0074) | unsat 331 (expected about 196) wrong 48 iters 103
+  E3 settle: wrong decisions 48 (missed 23, false 25) | her unique left 34 | mismatched cells 75 (finder sized for 49, 24-bit symbols): 28 settled by value, 47 from scratch (4760 bits), 0 of them listed by him (her wrong removals 0)
+t2 ok=1 stage=0 msgs=8 KB=20.687 282s | M1 729728 l1 88449 (H 78972) bp 0/0 top 0 | U1 3347 U2 45 D1 5599 | M2 0 l2 9638 (H 0) bp -1/-1 top 0 tie 0 unres 0 | M3 0 l3 26611 (H 19940) bp 331/48 top 0 ge 0 | res s 23 x 34 (nh 26.6) wrong 25/0
+  E3 attempt 0: vars 2922227 rows 26728 (H 20033, noise items 22, q 0.0073) | unsat 130 (expected about 196) wrong 4 iters 91
+  E3 settle: wrong decisions 4 (missed 3, false 1) | her unique left 22 | mismatched cells 24 (finder sized for 49, 24-bit symbols): 20 settled by value, 4 from scratch (408 bits), 0 of them listed by him (her wrong removals 0)
+t1 ok=1 stage=0 msgs=6 KB=19.965 296s | M1 729728 l1 88449 (H 78972) bp 0/0 top 0 | U1 3367 U2 29 D1 5635 | M2 0 l2 9460 (H 0) bp -1/-1 top 0 tie 0 unres 0 | M3 0 l3 26728 (H 20033) bp 130/4 top 0 ge 0 | res s 3 x 22 (nh 26.6) wrong 1/0
+  E3 attempt 0: vars 2922227 rows 26591 (H 19924, noise items 16, q 0.0074) | unsat 147 (expected about 196) wrong 4 iters 100
+  E3 settle: wrong decisions 4 (missed 2, false 2) | her unique left 16 | mismatched cells 19 (finder sized for 49, 24-bit symbols): 15 settled by value, 4 from scratch (442 bits), 0 of them listed by him (her wrong removals 0)
+t0 ok=1 stage=0 msgs=6 KB=19.954 448s | M1 729728 l1 88449 (H 78972) bp 0/0 top 0 | U1 3369 U2 29 D1 5645 | M2 0 l2 9462 (H 0) bp -1/-1 top 0 tie 0 unres 0 | M3 0 l3 26591 (H 19924) bp 147/4 top 0 ge 0 | res s 2 x 16 (nh 26.6) wrong 2/0
+  E3 attempt 0: vars 2922227 rows 26630 (H 19955, noise items 29, q 0.0074) | unsat 223 (expected about 196) wrong 22 iters 98
+  E3 settle: wrong decisions 22 (missed 11, false 11) | her unique left 29 | mismatched cells 47 (finder sized for 49, 24-bit symbols): 25 settled by value, 22 from scratch (1938 bits), 0 of them listed by him (her wrong removals 0)
+t3 ok=1 stage=0 msgs=6 KB=20.111 508s | M1 729728 l1 88449 (H 78972) bp 2/1 top 0 | U1 3360 U2 23 D1 5640 | M2 0 l2 9347 (H 0) bp -1/-1 top 0 tie 0 unres 0 | M3 0 l3 26630 (H 19955) bp 223/22 top 0 ge 0 | res s 11 x 29 (nh 26.6) wrong 11/0
+  E3 attempt 0: vars 2922227 rows 26787 (H 20079, noise items 20, q 0.0073) | unsat 278 (expected about 196) wrong 16 iters 103
+  E3 settle: wrong decisions 16 (missed 4, false 12) | her unique left 20 | mismatched cells 34 (finder sized for 49, 24-bit symbols): 18 settled by value, 16 from scratch (1683 bits), 0 of them listed by him (her wrong removals 0)
+t4 ok=1 stage=0 msgs=8 KB=20.451 522s | M1 729728 l1 88449 (H 78972) bp 144/426 top 1 | U1 3367 U2 27 D1 5643 | M2 0 l2 9365 (H 0) bp -1/-1 top 0 tie 0 unres 0 | M3 0 l3 26787 (H 20079) bp 278/16 top 0 ge 0 | res s 4 x 20 (nh 26.6) wrong 12/0
+  E3 attempt 0: vars 2922227 rows 26602 (H 19891, noise items 27, q 0.0076) | unsat 188 (expected about 203) wrong 9 iters 99
+  E3 settle: wrong decisions 9 (missed 4, false 5) | her unique left 27 | mismatched cells 32 (finder sized for 50, 24-bit symbols): 22 settled by value, 10 from scratch (1037 bits), 0 of them listed by him (her wrong removals 0)
+t5 ok=1 stage=0 msgs=8 KB=20.380 799s | M1 729728 l1 88449 (H 78972) bp 337/1109 top 1 | U1 3363 U2 31 D1 5627 | M2 0 l2 9530 (H 0) bp -1/-1 top 0 tie 0 unres 1 | M3 0 l3 26602 (H 19891) bp 188/9 top 0 ge 0 | res s 4 x 27 (nh 26.6) wrong 5/0
+T12_DONE

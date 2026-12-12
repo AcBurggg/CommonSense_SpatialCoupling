@@ -1,0 +1,12 @@
+# Left out of git: by-products of runs and local backups.
+# Result files (*.jsonl) and the logs and outputs that the notes refer to are kept.
+*.err
+!twoway/archive/c2f/runs/e1.err
+*.trace
+*.stackdump
+*.pyc
+__pycache__/
+backup_before_*.tgz
+# working folder of a run on the real snapshots (one file per part); the finished run is runs/eth_real.jsonl
+twoway/fpdf/eth_real/
+twoway/fpdf/eth_50d/

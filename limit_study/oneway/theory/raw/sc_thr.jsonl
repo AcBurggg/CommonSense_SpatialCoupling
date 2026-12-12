@@ -1,0 +1,2 @@
+{"mode":"scthr","q":2,"kdist":"5:1.0000","nd":101,"w":6,"wfrac":0.1000,"Nb":1500,"iters_max":3000,"r_lo":9.5859,"r_hi":9.6250,"iters_at_hi":1535,"raw_cost_over_LB":1.1892,"secs":1004}
+{"mode":"scthr","q":0,"kdist":"8:1.0000","nd":101,"w":6,"wfrac":0.0500,"Nb":1500,"iters_max":3000,"r_lo":3.2000,"r_hi":3.2242,"iters_at_hi":1894,"raw_cost_over_LB":nan,"secs":5380}

@@ -1,0 +1,41 @@
+1000 vs 1000 (n=1e5)         n=100000 a=1000 b=1000
+   eq.(6) bound                 16174.9 bits  = 2.0219 KB
+   H(f|X)+H(f|Y), iid           16187.5 bits
+   IC(AND) * |U|                19072.9 bits  = 2.3841 KB   = 1.1792 x eq.(6)   (excess 2885.4 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 2885.4 bits  (m = min, M = max of a, b);  1.443 bits per unique element
+1000 vs 1000 (n=1e6)         n=1000000 a=1000 b=1000
+   eq.(6) bound                 22805.8 bits  = 2.8507 KB
+   H(f|X)+H(f|Y), iid           22818.4 bits
+   IC(AND) * |U|                25703.8 bits  = 3.2130 KB   = 1.1271 x eq.(6)   (excess 2885.4 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 2885.4 bits  (m = min, M = max of a, b);  1.443 bits per unique element
+10000 vs 10000 (n=1e6)       n=1000000 a=10000 b=10000
+   eq.(6) bound                161858.9 bits  = 20.2324 KB
+   H(f|X)+H(f|Y), iid          161874.8 bits
+   IC(AND) * |U|               190728.7 bits  = 23.8411 KB   = 1.1784 x eq.(6)   (excess 28853.9 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 28853.9 bits  (m = min, M = max of a, b);  1.443 bits per unique element
+Ethereum 1/100 shape         n=2916526 a=3403 b=5701
+   eq.(6) bound                 97588.9 bits  = 12.1986 KB
+   H(f|X)+H(f|Y), iid           97603.7 bits
+   IC(AND) * |U|               109955.9 bits  = 13.7445 KB   = 1.1267 x eq.(6)   (excess 12352.2 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 12352.2 bits  (m = min, M = max of a, b);  1.357 bits per unique element
+Ethereum one-day pair        n=291682708 a=340292 b=570128
+   eq.(6) bound               9760655.3 bits  = 1220.0819 KB
+   H(f|X)+H(f|Y), iid         9760676.7 bits
+   IC(AND) * |U|             10995903.5 bits  = 1374.4879 KB   = 1.1266 x eq.(6)   (excess 1235226.9 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 1235226.9 bits  (m = min, M = max of a, b);  1.357 bits per unique element
+Ethereum fifty-day pair      n=275336923 a=5636348 b=16885834
+   eq.(6) bound             132933571.8 bits  = 16616.6965 KB
+   H(f|X)+H(f|Y), iid       132933597.6 bits
+   IC(AND) * |U|            158118891.1 bits  = 19764.8614 KB   = 1.1895 x eq.(6)   (excess 25185293.5 bits)
+   sparse-limit formula  excess = (2 m + m ln(M/m)) / ln 2 = 25185293.5 bits  (m = min, M = max of a, b);  1.118 bits per unique element
+
+   |U| = 2^19.93     empty/unique =       0.0501   IC/eq.(6) = 1.0187
+   |U| = 2^19.94     empty/unique =        0.501   IC/eq.(6) = 1.0639
+   |U| = 2^19.94     empty/unique =            1   IC/eq.(6) = 1.0804
+   |U| = 2^19.94     empty/unique =            2   IC/eq.(6) = 1.0949
+   |U| = 2^19.95     empty/unique =         5.01   IC/eq.(6) = 1.1090
+   |U| = 2^20.07     empty/unique =         50.1   IC/eq.(6) = 1.1238
+   |U| = 2^20.93     empty/unique =          501   IC/eq.(6) = 1.1266
+   |U| = 2^23.93     empty/unique =     7.52e+03   IC/eq.(6) = 1.1270
+   |U| = 2^39.93     empty/unique =     5.25e+08   IC/eq.(6) = 1.1271
+   |U| = 2^159.9     empty/unique =     6.98e+44   IC/eq.(6) = 1.1271
