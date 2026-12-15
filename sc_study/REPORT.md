@@ -363,6 +363,51 @@ in every configuration.
   cost. BP lowers the threshold from 8.0× to 6.0×, but near that threshold it needs more rounds,
   so its best cost (11.19 KB) is within 1.5% of MP's (11.35 KB).
 
+For a reproducible example of the wave, we ran `bidir_sim` with seed 1,
+`k=5`, a 5% window, and `l/(dA+dB)=5`. Each party had 1,000 unique
+elements and the sets shared 100,000 elements. After 20 decoding turns,
+Bob had identified 100% of his unique elements in the first position
+decile and 83% in the last. Recovery in deciles 3–8 ranged from 3% to
+13%. The trial stopped without exact recovery. Deciles group elements
+by their lowest sketch row.
+
+The trace can be reproduced from `sc_study/` with
+`./bidir_sim n=100000 dA=1000 dB=1000 k=5 ratio=5 matrix=sc wfrac=0.05 offsets=tle decoder=bp trials=1 seed=1 max_rounds=40 verbose=3`
+after building the simulator as shown in the appendix.
+
+
+<details>
+<summary>Decoding-wave data for Figure 4</summary>
+
+The following data give the fraction decoded in each position decile,
+by the simulator. Each turn records both parties after the active
+party's decoding step.
+
+| Turn | Active | Alice (deciles 1–10) | Bob (deciles 1–10) |
+| ---: | --- | --- | --- |
+| 1 | Bob | 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00, 0.00 | 0.29, 0.02, 0.01, 0.01, 0.06, 0.03, 0.12, 0.08, 0.06, 0.29 |
+| 2 | Alice | 0.37, 0.06, 0.06, 0.05, 0.07, 0.04, 0.08, 0.08, 0.03, 0.46 | 0.29, 0.02, 0.01, 0.01, 0.06, 0.03, 0.12, 0.08, 0.06, 0.29 |
+| 3 | Bob | 0.37, 0.06, 0.06, 0.05, 0.07, 0.04, 0.08, 0.08, 0.03, 0.46 | 0.52, 0.03, 0.03, 0.01, 0.09, 0.03, 0.13, 0.13, 0.07, 0.50 |
+| 4 | Alice | 0.58, 0.07, 0.07, 0.06, 0.08, 0.04, 0.09, 0.09, 0.04, 0.59 | 0.52, 0.03, 0.03, 0.01, 0.09, 0.03, 0.13, 0.13, 0.07, 0.50 |
+| 5 | Bob | 0.58, 0.07, 0.07, 0.06, 0.08, 0.04, 0.09, 0.09, 0.04, 0.59 | 0.67, 0.05, 0.03, 0.03, 0.09, 0.04, 0.13, 0.13, 0.07, 0.60 |
+| 6 | Alice | 0.75, 0.12, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.05, 0.62 | 0.67, 0.05, 0.03, 0.03, 0.09, 0.04, 0.13, 0.13, 0.07, 0.60 |
+| 7 | Bob | 0.75, 0.12, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.05, 0.62 | 0.89, 0.10, 0.03, 0.03, 0.09, 0.04, 0.13, 0.13, 0.08, 0.65 |
+| 8 | Alice | 0.98, 0.28, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.06, 0.67 | 0.89, 0.10, 0.03, 0.03, 0.09, 0.04, 0.13, 0.13, 0.08, 0.65 |
+| 9 | Bob | 0.98, 0.28, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.06, 0.67 | 0.99, 0.34, 0.04, 0.03, 0.09, 0.04, 0.13, 0.13, 0.09, 0.67 |
+| 10 | Alice | 1.00, 0.40, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.06, 0.74 | 0.99, 0.34, 0.04, 0.03, 0.09, 0.04, 0.13, 0.13, 0.09, 0.67 |
+| 11 | Bob | 1.00, 0.40, 0.07, 0.06, 0.09, 0.04, 0.09, 0.09, 0.06, 0.74 | 1.00, 0.41, 0.04, 0.03, 0.09, 0.04, 0.13, 0.13, 0.11, 0.79 |
+| 12 | Alice | 1.00, 0.49, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.06, 0.80 | 1.00, 0.41, 0.04, 0.03, 0.09, 0.04, 0.13, 0.13, 0.11, 0.79 |
+| 13 | Bob | 1.00, 0.49, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.06, 0.80 | 1.00, 0.68, 0.05, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 14 | Alice | 1.00, 0.57, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.68, 0.05, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 15 | Bob | 1.00, 0.57, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.70, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 16 | Alice | 1.00, 0.58, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.70, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 17 | Bob | 1.00, 0.58, 0.07, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.72, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 18 | Alice | 1.00, 0.58, 0.08, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.72, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 19 | Bob | 1.00, 0.58, 0.08, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.72, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+| 20 | Alice | 1.00, 0.58, 0.08, 0.06, 0.09, 0.04, 0.09, 0.10, 0.07, 0.84 | 1.00, 0.72, 0.06, 0.03, 0.09, 0.04, 0.13, 0.13, 0.12, 0.83 |
+
+</details>
+
 **Conclusion.** Spatial coupling substantially improves one-directional SetX (§4: 2.31× → 1.56×
 of the lower bound). For symmetric bidirectional SetX with CommonSense's ping-pong protocol it
 does not reduce communication and roughly doubles the round count. Making coupling work in two
