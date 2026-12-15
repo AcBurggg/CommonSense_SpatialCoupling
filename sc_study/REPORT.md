@@ -380,6 +380,7 @@ after building the simulator as shown in the appendix.
 <summary>Decoding-wave data for Figure 4</summary>
 
 The following data give the fraction decoded in each position decile,
+ordered from decile 1 to 10. Values are rounded to two decimal places
 by the simulator. Each turn records both parties after the active
 party's decoding step.
 
